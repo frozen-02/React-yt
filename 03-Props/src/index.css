@@ -1,0 +1,48 @@
+*{
+  margin: 10;
+  padding: 10;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+html,
+body{
+  height: 100%;
+  width: 100%;
+}
+
+body{
+  background-color: black;
+}
+.parent{
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card{
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  border: 1px solid white;
+  border-radius: 10px;
+  background-color: #222;
+}
+
+.card button{
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #61dafb;
+  color: black;
+  cursor: pointer;
+}
+
+.card img{
+  height: 150px;
+  width: 200px;
+  object-fit: fill;
+  border-radius: 10px;
+}
